@@ -1,0 +1,7 @@
+name: minecraftspawn-egg
+version: '$version'
+main: io.github.willychen168.minecraftSpawnEgg.MinecraftSpawnEgg
+bootstrapper: io.github.willychen168.minecraftSpawnEgg.MinecraftSpawnEggBootstrap
+loader: io.github.willychen168.minecraftSpawnEgg.MinecraftSpawnEggLoader
+api-version: '1.21.11'
+load: POSTWORLD
